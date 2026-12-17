@@ -1,105 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VALORA | Elegance in Every Detail</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#171717}header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}.logo{font:30px Georgia,serif;letter-spacing:5px}.logo span{color:#bd9852}nav a{margin:0 10px;color:#222;text-decoration:none;font-size:12px;letter-spacing:1px}.hero{min-height:500px;padding:90px 8%;color:white;background:linear-gradient(90deg,#000b,#0002),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600') center/cover}.hero small{color:#e3c88c;letter-spacing:4px}.hero h1{font:clamp(48px,7vw,82px) Georgia,serif;margin:20px 0}.hero p{max-width:430px;line-height:1.8}.btn{display:inline-block;background:#c5a15c;color:#111;padding:15px 24px;text-decoration:none;letter-spacing:1px;font-size:11px;margin-top:15px}.section{padding:65px 6%;max-width:1300px;margin:auto}.title{text-align:center;margin-bottom:35px}.title small{color:#a17e42;letter-spacing:3px}.title h2{font:38px Georgia,serif}.cats,.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.cat{height:190px;position:relative}.cat img,.product img{width:100%;height:100%;object-fit:cover}.cat b{position:absolute;bottom:0;left:0;right:0;padding:25px 10px 12px;text-align:center;color:white;background:linear-gradient(transparent,#000b);font:22px Georgia,serif}.product img{height:280px}.product h3{font:20px Georgia,serif;margin:10px 0 5px}.product p{font-size:13px}.product button{width:100%;padding:12px;background:#111;color:white;border:0;cursor:pointer}.banner{text-align:center;background:#f6f2ea;padding:55px 20px}.banner h2{font:34px Georgia,serif}footer{background:#111;color:#ddd;text-align:center;padding:40px;font-size:12px;line-height:2}
-.creator-section{background:#f7f4ee;padding:70px 6%}
-.creator-wrap{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
-.creator-copy h2{font:38px Georgia,serif;margin:12px 0}
-.creator-copy p{color:#666;line-height:1.8;font-size:14px}
-.creator-form{background:#fff;padding:28px;border:1px solid #e8e2d8}
-.creator-form label{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;margin:14px 0 6px}
-.creator-form input,.creator-form select,.creator-form textarea{width:100%;padding:12px;border:1px solid #ddd;font:14px Arial}
-.creator-form textarea{min-height:95px;resize:vertical}
-.creator-form button{width:100%;margin-top:18px;padding:15px;background:#bd9852;border:0;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
-.checkout-section{background:#111;color:#fff;padding:60px 6%;text-align:center}.checkout-inner{max-width:760px;margin:auto}.checkout-section h2{font:36px Georgia,serif;margin:10px 0}.checkout-section p{color:#d4d0c8;line-height:1.7;font-size:14px}.checkout-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}.pay-option{background:#fff;color:#111;border:1px solid #d8c08f;padding:14px 24px;min-width:145px;font-size:14px;cursor:pointer}.pay-option:focus,.pay-option.active{outline:2px solid #c5a15c}.order-box{background:#fff;color:#111;text-align:left;padding:22px;margin:20px auto;max-width:600px}.order-box h3{font:23px Georgia,serif;margin:0 0 12px}.order-list{padding-left:20px;line-height:1.9;font-size:14px}.checkout-note{font-size:12px!important;color:#c8b98f!important}.checkout-cta{background:#c5a15c;color:#111;border:0;padding:15px 25px;letter-spacing:1px;cursor:pointer}
-@media(max-width:700px){.creator-wrap{grid-template-columns:1fr}.creator-form{padding:20px}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171512">
+<title>VALORA — The Art of Luxury Hair</title>
+<style>
+:root{--ink:#171512;--cream:#f5f0e8;--paper:#fbf9f5;--gold:#b99a63;--muted:#827b70;--line:#e5ded2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.announcement{background:var(--ink);color:#e9ddc8;text-align:center;padding:10px 16px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fbf9f5;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.brand{font-family:Georgia,serif;font-size:31px;letter-spacing:6px;font-weight:400}.brand small{display:block;font-family:Arial,sans-serif;font-size:7px;letter-spacing:3px;text-align:center;margin-top:4px;color:var(--muted)}
+nav{display:flex;gap:30px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}nav a:hover,.text-link:hover{color:var(--gold)}
+.header-actions{display:flex;gap:18px;font-size:11px;letter-spacing:1px}.icon-btn{border:0;background:none;padding:5px;color:var(--ink)}
+.menu-toggle{display:none;border:0;background:none;font-size:22px}
+.hero{min-height:590px;background:linear-gradient(90deg,rgba(15,13,11,.78),rgba(15,13,11,.12)),url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=2000&q=85') center 36%/cover;display:flex;align-items:center;padding:70px 9%;color:#fff}
+.hero-copy{max-width:490px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,82px);font-weight:400;line-height:1.02;margin:20px 0}.hero p{font-size:13px;line-height:1.9;color:#eee7dc;max-width:390px}.button{display:inline-block;background:var(--gold);color:#171512;border:1px solid var(--gold);padding:16px 27px;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-top:22px;transition:.2s}.button:hover{background:transparent;color:var(--gold)}
+.section{padding:86px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{color:var(--gold)}h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,48px);margin:12px 0}.section-head p{font-size:12px;color:var(--muted);line-height:1.8}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{height:360px;position:relative;overflow:hidden;background:#ddd}.category img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.category:hover img{transform:scale(1.04)}.category:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.category-label{position:absolute;z-index:1;bottom:25px;left:25px;color:#fff}.category-label span{font-size:9px;letter-spacing:2px;text-transform:uppercase}.category-label h3{font-family:Georgia,serif;font-size:29px;font-weight:400;margin:7px 0}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{position:relative}.product-image{height:310px;background:#eee8df;position:relative;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product-card:hover img{transform:scale(1.035)}.badge{position:absolute;top:13px;left:13px;background:#fbf9f5;padding:7px 9px;font-size:8px;letter-spacing:1px;text-transform:uppercase}.heart{position:absolute;top:10px;right:10px;border:0;border-radius:50%;width:32px;height:32px;background:#fbf9f5;font-size:17px}.heart.active{color:#a34d4d}.product-info{padding:15px 2px}.product-info h3{font-family:Georgia,serif;font-size:19px;font-weight:400;margin:0 0 7px}.product-info p{font-size:10px;letter-spacing:1px;color:var(--muted);margin:0 0 10px}.price{font-size:12px;letter-spacing:1px}.add{display:block;width:100%;margin-top:12px;padding:12px;background:transparent;border:1px solid var(--ink);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.add:hover{background:var(--ink);color:#fff}
+.story{display:grid;grid-template-columns:1fr 1fr;min-height:480px;background:var(--cream)}.story-image{min-height:420px;background:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85') center/cover}.story-copy{padding:70px 12%;display:flex;flex-direction:column;justify-content:center}.story-copy p{font-size:12px;line-height:2;color:var(--muted);max-width:430px}
+.newsletter{text-align:center;background:#eae2d5;padding:70px 20px}.newsletter p{font-size:12px;color:var(--muted)}.signup{display:flex;max-width:440px;margin:25px auto 0}.signup input{flex:1;min-width:0;padding:15px;border:1px solid #cfc4b3;background:transparent;font-size:11px}.signup button{border:0;background:var(--ink);color:#fff;padding:0 20px;font-size:9px;letter-spacing:1px}
+footer{background:var(--ink);color:#eee7dc;padding:55px 7% 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.footer-col h4{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:400}.footer-col a,.footer-col p{display:block;font-size:11px;color:#c5bdb1;line-height:2.2}.copyright{border-top:1px solid #39352e;margin-top:40px;padding-top:20px;font-size:9px;color:#9b9387;letter-spacing:1px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;justify-content:flex-end}.drawer.open{display:flex}.drawer-panel{width:min(420px,92vw);background:var(--paper);height:100%;padding:28px;overflow:auto}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h3{font-family:Georgia,serif;font-weight:400;font-size:25px}.close{border:0;background:none;font-size:24px}.cart-item{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);font-size:12px}.cart-item img{width:76px;height:90px;object-fit:cover}.cart-total{display:flex;justify-content:space-between;margin-top:24px;font-size:13px}.checkout{width:100%;background:var(--ink);color:#fff;border:0;padding:16px;margin-top:20px;font-size:10px;letter-spacing:2px}
+@media(max-width:850px){nav{gap:14px}.products{grid-template-columns:repeat(2,1fr)}.product-image{height:280px}.category{height:300px}}
+@media(max-width:620px){header{height:70px;padding:0 5%}.brand{font-size:25px}.brand small{font-size:6px}.menu-toggle{display:block}.header-actions{gap:9px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}nav.show{display:flex}.hero{min-height:540px;padding:55px 7%;background-position:58% center}.hero-copy{max-width:330px}.section{padding:65px 5%}.categories{grid-template-columns:1fr;gap:14px}.category{height:330px}.products{gap:12px}.product-image{height:220px}.product-info h3{font-size:17px}.story{grid-template-columns:1fr}.story-image{min-height:330px}.story-copy{padding:55px 8%}.footer-top{display:grid;grid-template-columns:1fr 1fr}.footer-brand-wrap{grid-column:1/-1}.signup button{padding:0 12px}}
+</style>
+</head>
+<body>
+<div class="announcement">Complimentary luxury packaging on every order</div>
+<header>
+<button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<a class="brand" href="#">VALORA<small>THE ART OF LUXURY HAIR</small></a>
+<nav><a href="#">Home</a><a href="#shop">Shop All</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#creator-application">Creator application</a><a href="#contact">Contact</a></nav>
+<div class="header-actions"><button class="icon-btn" onclick="alert('Search will be added in the next build step.')">SEARCH</button><button class="icon-btn" onclick="openDrawer()">BAG (<span id="bag-count">0</span>)</button></div>
+</header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">A new standard in hair luxury</div><h1>Beauty, in<br>every strand.</h1><p>Discover thoughtfully selected wigs designed to make every look feel effortless, elevated and entirely yours.</p><a class="button" href="#shop">Explore the collection</a></div></section>
+<section class="section" id="collections"><div class="section-head"><div class="eyebrow">Discover your signature</div><h2>The Collections</h2><p>Considered textures. Beautiful movement. A look for every version of you.</p></div>
+<div class="categories">
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Long sleek hair look"><div class="category-label"><span>Polished & timeless</span><h3>Sleek & Straight</h3></div></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80" alt="Soft waves hairstyle"><div class="category-label"><span>Soft, effortless volume</span><h3>Waves & Curls</h3></div></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=80" alt="Luxury beauty portrait" onerror="this.src='https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80'"><div class="category-label"><span>Seamless finish</span><h3>Lace Essentials</h3></div></a>
+</div></section>
+<section class="section" id="shop" style="background:#fff"><div class="section-head"><div class="eyebrow">The Valora edit</div><h2>Featured Pieces</h2><p>Explore a first look at the styles that define the collection.</p></div>
+<div class="products" id="product-grid">
+<article class="product-card"><div class="product-image"><span class="badge">Bestseller</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Sleek straight hair inspiration"></div><div class="product-info"><h3>The Amina</h3><p>Silky Straight · 22 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Amina')">Add to bag</button></div></article>
+<article class="product-card"><div class="product-image"><span class="badge">New arrival</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Soft curl hair inspiration"></div><div class="product-info"><h3>The Zuri</h3><p>Soft Wave · 20 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Zuri')">Add to bag</button></div></article>
+<article class="product-card"><div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Voluminous hairstyle inspiration"></div><div class="product-info"><h3>The Sade</h3><p>Body Wave · 24 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Sade')">Add to bag</button></div></article>
+<article class="product-card"><div class="product-image"><span class="badge">Signature</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="Elegant hair look" onerror="this.src='https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80'"></div><div class="product-info"><h3>The Nia</h3><p>Natural Texture · 18 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Nia')">Add to bag</button></div></article>
+</div></section>
+<section class="story" id="story"><div class="story-image"></div><div class="story-copy"><div class="eyebrow">The Valora philosophy</div><h2>Luxury is in<br>the details.</h2><p>At VALORA, beautiful hair is more than a finishing touch. It is a feeling. Our vision is to make choosing your next look feel personal, considered and beautifully simple.</p><a class="button" href="#contact" style="align-self:flex-start">Discover VALORA</a></div></section>
 
-@media(max-width:700px){nav{display:none}.cats,.products{grid-template-columns:repeat(2,1fr)}.cat{height:150px}.product img{height:220px}.hero{min-height:420px;padding:75px 7%}}
-</style></head><body><header><div class="logo">VAL<span>O</span>RA</div><nav><a href="#shop">SHOP</a><a href="#categories">CATEGORIES</a><a href="#about">OUR STORY</a><a href="#checkout">CHECKOUT</a><a href="#creators">CREATORS</a><a href="#contact">CONTACT</a></nav><div><a href="#checkout" style="color:#222;text-decoration:none">♡　🛍 BAG / CHECKOUT</a></div></header>
-<section class="hero"><small>THE ART OF EVERYDAY LUXURY</small><h1>Elegance in<br>Every Detail.</h1><p>Discover considered pieces for your wardrobe, beauty ritual and everyday expression.</p><a class="btn" href="#shop">EXPLORE THE COLLECTION</a></section>
-<section class="section" id="categories"><div class="title"><small>EXPLORE VALORA</small><h2>Shop by Category</h2></div><div class="cats"><a class="cat" href="#shop"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"><b>Fashion</b></a><a class="cat" href="#shop"><img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?w=600"><b>Fabrics</b></a><a class="cat" href="#shop"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600"><b>Wigs & Hair</b></a><a class="cat" href="#shop"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"><b>Shoes & Bags</b></a></div></section>
-<section class="section" id="shop"><div class="title"><small>CURATED FOR YOUR LIFESTYLE</small><h2>The VALORA Collection</h2></div><div class="products"><div class="product"><img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700"><h3>Satin Evening Dress</h3><p>$128.00</p><button onclick="add('Satin Evening Dress',128)">ADD TO BAG</button></div><div class="product"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700"><h3>Tailored Blazer</h3><p>$165.00</p><button onclick="add('Tailored Blazer',165)">ADD TO BAG</button></div><div class="product"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700"><h3>Leather Tote</h3><p>$110.00</p><button onclick="add('Leather Tote',110)">ADD TO BAG</button></div><div class="product"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700"><h3>Statement Earrings</h3><p>$38.00</p><button onclick="add('Statement Earrings',38)">ADD TO BAG</button></div></div></section>
-<section class="checkout-section" id="checkout">
-  <div class="checkout-inner">
-    <small style="color:#d7bb7e;letter-spacing:3px">A SIMPLE, PERSONAL CHECKOUT</small>
-    <h2>Ready for your VALORA pieces?</h2>
-    <p>Add your selections to your bag, review your items below, then choose a payment preference. Our team will confirm availability, your final total and payment instructions before you pay.</p>
-    <div class="order-box">
-      <h3>Your bag</h3>
-      <div id="bag-items">Your bag is currently empty.</div>
-      <p id="bag-count" style="color:#777;margin-bottom:0">0 items</p>
-    </div>
-    <p><strong style="color:#fff">Preferred payment method</strong></p>
-    <div class="checkout-actions" role="group" aria-label="Choose a preferred payment method">
-      <button class="pay-option" type="button" onclick="choosePayment(this,'Apple Pay')"> Pay</button>
-      <button class="pay-option" type="button" onclick="choosePayment(this,'Credit or debit card')">Card</button>
-      <button class="pay-option" type="button" onclick="choosePayment(this,'Other payment method')">More</button>
-    </div>
-    <p id="payment-choice" aria-live="polite">Select your preferred payment method.</p>
-    <button class="checkout-cta" type="button" onclick="sendOrder()">CONTINUE TO ORDER CONFIRMATION</button>
-    <p class="checkout-note">VALORA will confirm the final price and send payment instructions directly. Online card and Apple Pay processing will only work once a secure payment provider is connected.</p>
+<section class="section" id="creator-application" style="background:#f5f0e8">
+  <div class="section-head">
+    <div class="eyebrow">WELCOME LOVELIES</div>
+    <h2>Creator application</h2>
+    <p>Please complete the application below. We will review your submission and contact you if selected. Please provide only information needed to review your application and arrange creator logistics.</p>
   </div>
+  <form id="creator-form" style="max-width:760px;margin:0 auto;display:grid;gap:20px">
+    <label>1. First and last name *<input required name="name" placeholder="First and last name" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <label>2. Email address *<input required type="email" name="email" placeholder="Email address" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>3. Home address for shipping *</legend><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px"><input required name="street" placeholder="Street Name" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="city" placeholder="City" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="state" placeholder="State" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="zip" placeholder="ZIP Code" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"></div></fieldset>
+    <label>4. Phone number *<input required type="tel" name="phone" placeholder="Phone number" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <label>5. TikTok username *<input required name="tiktok" placeholder="TikTok username" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>6. Preferred payment schedule *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="schedule" value="Weekly"> Weekly</label><label style="display:inline-flex;gap:8px"><input type="radio" name="schedule" value="Monthly"> Monthly</label></fieldset>
+    <label>7. Who referred you? *<input required name="referral" placeholder="Who referred you?" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>8. Any previous experience? *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="experience" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="experience" value="No"> No</label></fieldset>
+    <fieldset style="border:0;padding:0;margin:0"><legend>9. How’d you like to receive payment? *</legend><label style="display:inline-flex;gap:8px;margin-top:12px"><input required type="radio" name="payment" value="Paycheck"> Paycheck</label></fieldset>
+    <label>10.Actual bank name (local banks not money apps) examples Chase bank, Wells Fargo, usaa or any credit union.? *<input required name="bank" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>11. By posting our brand items, you agree to use only approved materials in their original form, give clear credit to our brand, and use them solely for promotional purposes. Do not imply endorsement, share sensitive content, or use our items inappropriately. We reserve the right to revoke usage at any time, and posting signifies your agreement to these terms. *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="terms" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="terms" value="No"> No</label></fieldset>
+    <label>12. Why are you the best fit for us? *<textarea required name="fit" rows="4" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <label>13. Mention 3 preferred hairs and colors *<textarea required name="preferences" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <label>14. Do you have any questions? If you do, write it out here.<textarea name="questions" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <button class="button" type="submit" style="justify-self:start">Submit application</button>
+  </form>
 </section>
 
-<section class="creator-section" id="creators">
-  <div class="creator-wrap">
-    <div class="creator-copy">
-      <small style="color:#a17e42;letter-spacing:3px">THE VALORA CREATOR CIRCLE</small>
-      <h2>Create with VALORA.</h2>
-      <p>Are you a content creator, influencer, stylist or fashion voice? We would love to hear from you. Apply to be considered for product features, gifting opportunities and future brand collaborations.</p>
-      <p><strong>Who can apply?</strong><br>Fashion, beauty, lifestyle and culture creators across Instagram, TikTok, YouTube and other social platforms.</p>
-      <p>Tell us about your content and the community you have built. Our team can review your application and reach out if there is a potential fit.</p>
-    </div>
-    <form class="creator-form" onsubmit="event.preventDefault();alert('Thanks for your interest in the VALORA Creator Circle! This demo form is not connected to an inbox yet. Before launch, connect it to a form service or website backend so applications are received.');this.reset();">
-      <h3 style="font:26px Georgia,serif;margin:0">Creator & Influencer Application</h3>
-      <label for="creator-name">Full name</label>
-      <input id="creator-name" name="name" autocomplete="name" required placeholder="Your name">
-      <label for="creator-email">Email address</label>
-      <input id="creator-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
-      <label for="creator-platform">Main platform</label>
-      <select id="creator-platform" name="platform" required>
-        <option value="">Select a platform</option><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>Facebook</option><option>Blog / Website</option><option>Other</option>
-      </select>
-      <label for="creator-handle">Social media handle or profile link</label>
-      <input id="creator-handle" name="handle" required placeholder="@yourhandle or profile link">
-      <label for="creator-followers">Audience size</label>
-      <select id="creator-followers" name="audience" required>
-        <option value="">Select your audience size</option><option>Under 1,000</option><option>1,000–5,000</option><option>5,001–10,000</option><option>10,001–50,000</option><option>50,001–100,000</option><option>100,000+</option>
-      </select>
-      <label for="creator-niche">Content category</label>
-      <select id="creator-niche" name="niche" required>
-        <option value="">Choose your content category</option><option>Fashion</option><option>Beauty & Hair</option><option>Lifestyle</option><option>Fashion and Beauty</option><option>Other</option>
-      </select>
-      <label for="creator-message">Tell us about yourself and your audience</label>
-      <textarea id="creator-message" name="message" required placeholder="Share a little about your content and why you'd like to collaborate with VALORA."></textarea>
-      <button type="submit">Submit application</button>
-      <p style="font-size:11px;color:#777;line-height:1.6">Submitting this preview form will not send your details. A form receiver must be connected before the website goes live.</p>
-    </form>
-  </div>
-</section>
-
-<section class="banner" id="about"><h2>Luxury is in the details.</h2><p>Fashion, beauty and lifestyle — thoughtfully brought together.</p></section><footer id="contact"><div class="logo">VALORA</div>Elegance in Every Detail.<br>Customer Care · Shipping & Returns · Contact<br>© VALORA. All rights reserved.</footer><script>
-let bag=[];
-let selectedPayment='';
-function add(name,price){
-  bag.push({name,price});
-  renderBag();
-  alert(name+' added to your bag.');
-}
-function renderBag(){
-  const list=document.getElementById('bag-items');
-  const count=document.getElementById('bag-count');
-  if(!bag.length){list.textContent='Your bag is currently empty.';count.textContent='0 items';return;}
-  list.innerHTML='<ul class="order-list">'+bag.map(item=>'<li>'+item.name+' — $'+item.price.toFixed(2)+'</li>').join('')+'</ul>';
-  count.textContent=bag.length+' item(s) · Estimated subtotal: $'+bag.reduce((sum,item)=>sum+item.price,0).toFixed(2);
-}
-function choosePayment(button,method){
-  selectedPayment=method;
-  document.querySelectorAll('.pay-option').forEach(el=>el.classList.remove('active'));
-  button.classList.add('active');
-  document.getElementById('payment-choice').textContent='Preferred method: '+method;
-}
-function sendOrder(){
-  if(!bag.length){alert('Your bag is empty. Please add an item first.');return;}
-  if(!selectedPayment){alert('Please choose a preferred payment method.');return;}
-  alert('Your order summary is ready. Please contact VALORA to confirm availability, final pricing and secure payment instructions. No payment has been charged.');
-}
-</script></body></html>
+<section class="newsletter" id="contact"><div class="eyebrow">Stay in the know</div><h2>Letters from VALORA</h2><p>Be first to discover new arrivals, exclusive edits and beauty notes.</p><form class="signup" onsubmit="event.preventDefault();alert('Thank you for your interest. Newsletter signup will be connected before launch.');"><input type="email" placeholder="Your email address" required><button type="submit">SIGN UP</button></form></section>
+</main>
+<footer><div class="footer-top"><div class="footer-brand-wrap"><div class="footer-brand">VALORA</div><p style="font-size:9px;letter-spacing:2px;color:#b99a63">THE ART OF LUXURY HAIR</p></div><div class="footer-col"><h4>Explore</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a></div><div class="footer-col"><h4>Client care</h4><a href="#contact">Contact us</a><a href="#contact">Shipping & returns</a><a href="#contact">Wig care guide</a></div><div class="footer-col"><h4>Connect</h4><a href="#contact">Instagram</a><a href="#contact">Creator enquiries</a></div></div><div class="copyright">© 2026 VALORA. ALL RIGHTS RESERVED.</div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeDrawer()"><div class="drawer-panel"><div class="drawer-head"><h3>Your Shopping Bag</h3><button class="close" onclick="closeDrawer()">×</button></div><div id="cart-items"><p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p></div><div class="cart-total"><strong>Subtotal</strong><strong id="subtotal">—</strong></div><button class="checkout" onclick="alert('Checkout and secure payment will be connected before launch.')">CONTINUE TO CHECKOUT</button></div></div>
+<script>
+let cart=[];
+function addToBag(name){cart.push(name);document.getElementById('bag-count').textContent=cart.length;renderCart();openDrawer()}
+function renderCart(){const el=document.getElementById('cart-items');if(!cart.length){el.innerHTML='<p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p>';return}el.innerHTML=cart.map((n,i)=>`<div class="cart-item"><div><strong>${n}</strong><p style="color:#827b70">Price to be confirmed</p><button onclick="removeItem(${i})" style="border:0;background:none;text-decoration:underline;padding:0;font-size:10px">Remove</button></div></div>`).join('');}
+function removeItem(i){cart.splice(i,1);document.getElementById('bag-count').textContent=cart.length;renderCart()}
+function openDrawer(){document.getElementById('drawer').classList.add('open')}
+function closeDrawer(){document.getElementById('drawer').classList.remove('open')}
+function toggleHeart(btn){btn.classList.toggle('active');btn.textContent=btn.classList.contains('active')?'♥':'♡'}
+document.getElementById('creator-form').addEventListener('submit',function(e){e.preventDefault();alert('Your application form is ready, but submissions are not connected yet. We will connect it to your application inbox before launch.');});
+</script>
+</body></html>
