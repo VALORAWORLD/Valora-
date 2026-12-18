@@ -1,147 +1,73 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#171512">
-<title>VALORA — The Art of Luxury Hair</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VALORA — The Art of Luxury Hair</title>
 <style>
-:root{--ink:#171512;--cream:#f5f0e8;--paper:#fbf9f5;--gold:#b99a63;--muted:#827b70;--line:#e5ded2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
-.announcement{background:var(--ink);color:#e9ddc8;text-align:center;padding:10px 16px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
-header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fbf9f5;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.brand{font-family:Georgia,serif;font-size:31px;letter-spacing:6px;font-weight:400}.brand small{display:block;font-family:Arial,sans-serif;font-size:7px;letter-spacing:3px;text-align:center;margin-top:4px;color:var(--muted)}
-nav{display:flex;gap:30px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}nav a:hover,.text-link:hover{color:var(--gold)}
-.header-actions{display:flex;gap:18px;font-size:11px;letter-spacing:1px}.icon-btn{border:0;background:none;padding:5px;color:var(--ink)}
-.menu-toggle{display:none;border:0;background:none;font-size:22px}
-.hero{min-height:590px;background:linear-gradient(90deg,rgba(15,13,11,.78),rgba(15,13,11,.12)),url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=2000&q=85') center 36%/cover;display:flex;align-items:center;padding:70px 9%;color:#fff}
-.hero-copy{max-width:490px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,82px);font-weight:400;line-height:1.02;margin:20px 0}.hero p{font-size:13px;line-height:1.9;color:#eee7dc;max-width:390px}.button{display:inline-block;background:var(--gold);color:#171512;border:1px solid var(--gold);padding:16px 27px;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-top:22px;transition:.2s}.button:hover{background:transparent;color:var(--gold)}
-.section{padding:86px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{color:var(--gold)}h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,48px);margin:12px 0}.section-head p{font-size:12px;color:var(--muted);line-height:1.8}
-.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{height:360px;position:relative;overflow:hidden;background:#ddd}.category img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.category:hover img{transform:scale(1.04)}.category:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.category-label{position:absolute;z-index:1;bottom:25px;left:25px;color:#fff}.category-label span{font-size:9px;letter-spacing:2px;text-transform:uppercase}.category-label h3{font-family:Georgia,serif;font-size:29px;font-weight:400;margin:7px 0}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{position:relative}.product-image{height:310px;background:#eee8df;position:relative;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product-card:hover img{transform:scale(1.035)}.badge{position:absolute;top:13px;left:13px;background:#fbf9f5;padding:7px 9px;font-size:8px;letter-spacing:1px;text-transform:uppercase}.heart{position:absolute;top:10px;right:10px;border:0;border-radius:50%;width:32px;height:32px;background:#fbf9f5;font-size:17px}.heart.active{color:#a34d4d}.product-info{padding:15px 2px}.product-info h3{font-family:Georgia,serif;font-size:19px;font-weight:400;margin:0 0 7px}.product-info p{font-size:10px;letter-spacing:1px;color:var(--muted);margin:0 0 10px}.price{font-size:12px;letter-spacing:1px}.add{display:block;width:100%;margin-top:12px;padding:12px;background:transparent;border:1px solid var(--ink);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.add:hover{background:var(--ink);color:#fff}
-.story{display:grid;grid-template-columns:1fr 1fr;min-height:480px;background:var(--cream)}.story-image{min-height:420px;background:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85') center/cover}.story-copy{padding:70px 12%;display:flex;flex-direction:column;justify-content:center}.story-copy p{font-size:12px;line-height:2;color:var(--muted);max-width:430px}
-.newsletter{text-align:center;background:#eae2d5;padding:70px 20px}.newsletter p{font-size:12px;color:var(--muted)}.signup{display:flex;max-width:440px;margin:25px auto 0}.signup input{flex:1;min-width:0;padding:15px;border:1px solid #cfc4b3;background:transparent;font-size:11px}.signup button{border:0;background:var(--ink);color:#fff;padding:0 20px;font-size:9px;letter-spacing:1px}
-footer{background:var(--ink);color:#eee7dc;padding:55px 7% 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.footer-col h4{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:400}.footer-col a,.footer-col p{display:block;font-size:11px;color:#c5bdb1;line-height:2.2}.copyright{border-top:1px solid #39352e;margin-top:40px;padding-top:20px;font-size:9px;color:#9b9387;letter-spacing:1px}
-.drawer{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;justify-content:flex-end}.drawer.open{display:flex}.drawer-panel{width:min(420px,92vw);background:var(--paper);height:100%;padding:28px;overflow:auto}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h3{font-family:Georgia,serif;font-weight:400;font-size:25px}.close{border:0;background:none;font-size:24px}.cart-item{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);font-size:12px}.cart-item img{width:76px;height:90px;object-fit:cover}.cart-total{display:flex;justify-content:space-between;margin-top:24px;font-size:13px}.checkout{width:100%;background:var(--ink);color:#fff;border:0;padding:16px;margin-top:20px;font-size:10px;letter-spacing:2px}
-@media(max-width:850px){nav{gap:14px}.products{grid-template-columns:repeat(2,1fr)}.product-image{height:280px}.category{height:300px}}
-@media(max-width:620px){header{height:70px;padding:0 5%}.brand{font-size:25px}.brand small{font-size:6px}.menu-toggle{display:block}.header-actions{gap:9px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}nav.show{display:flex}.hero{min-height:540px;padding:55px 7%;background-position:58% center}.hero-copy{max-width:330px}.section{padding:65px 5%}.categories{grid-template-columns:1fr;gap:14px}.category{height:330px}.products{gap:12px}.product-image{height:220px}.product-info h3{font-size:17px}.story{grid-template-columns:1fr}.story-image{min-height:330px}.story-copy{padding:55px 8%}.footer-top{display:grid;grid-template-columns:1fr 1fr}.footer-brand-wrap{grid-column:1/-1}.signup button{padding:0 12px}}
-</style>
-</head>
-<body>
-<div class="announcement">Complimentary luxury packaging on every order</div>
-<header>
-<button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
-<a class="brand" href="#">VALORA<small>THE ART OF LUXURY HAIR</small></a>
-<nav><a href="#">Home</a><a href="#shop">Shop All</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#creator-application">Creator application</a><a href="#contact">Contact</a></nav>
-<div class="header-actions"><button class="icon-btn" onclick="alert('Search will be added in the next build step.')">SEARCH</button><button class="icon-btn" onclick="openDrawer()">BAG (<span id="bag-count">0</span>)</button></div>
-</header>
-<main>
-<section class="hero"><div class="hero-copy"><div class="eyebrow">A new standard in hair luxury</div><h1>Beauty, in<br>every strand.</h1><p>Discover thoughtfully selected wigs designed to make every look feel effortless, elevated and entirely yours.</p><a class="button" href="#shop">Explore the collection</a></div></section>
-<section class="section" id="collections"><div class="section-head"><div class="eyebrow">Discover your signature</div><h2>The Collections</h2><p>Considered textures. Beautiful movement. A look for every version of you.</p></div>
-<div class="categories">
-<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Long sleek hair look"><div class="category-label"><span>Polished & timeless</span><h3>Sleek & Straight</h3></div></a>
-<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80" alt="Soft waves hairstyle"><div class="category-label"><span>Soft, effortless volume</span><h3>Waves & Curls</h3></div></a>
-<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=80" alt="Luxury beauty portrait" onerror="this.src='https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80'"><div class="category-label"><span>Seamless finish</span><h3>Lace Essentials</h3></div></a>
-</div></section>
-<section class="section" id="shop" style="background:#fff"><div class="section-head"><div class="eyebrow">The Valora edit</div><h2>Featured Pieces</h2><p>Explore a first look at the styles that define the collection.</p></div>
-
-<div class="shop-tools" style="max-width:1180px;margin:0 auto 28px">
-  <div style="display:flex;gap:12px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px">
-    <label style="flex:1;min-width:220px"><span style="display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:7px">Search</span><input id="wig-search" type="search" placeholder="Search 20 wig types" style="width:100%;padding:13px;border:1px solid #d8d0c4;background:#fbf9f5"></label>
-    <button type="button" id="filter-toggle" class="add" style="width:auto;padding:14px 22px;margin:0">FILTERS</button>
-  </div>
-  <div id="filter-panel" style="display:block;border:1px solid #e5ded2;padding:20px;background:#fbf9f5">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:15px">
-      <label style="font-size:10px;letter-spacing:1px;text-transform:uppercase">LENGTH<select class="wig-filter" data-filter="length" style="display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #d8d0c4;background:white"><option value="">All lengths</option><option value="10–14">10–14 inches</option><option value="16–20">16–20 inches</option><option value="22–26">22–26 inches</option><option value="28–32">28–32 inches</option></select></label>
-      <label style="font-size:10px;letter-spacing:1px;text-transform:uppercase">TEXTURE<select class="wig-filter" data-filter="texture" style="display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #d8d0c4;background:white"><option value="">All textures</option><option>Straight</option><option>Body Wave</option><option>Deep Wave</option><option>Curly</option></select></label>
-      <label style="font-size:10px;letter-spacing:1px;text-transform:uppercase">COLOR<select class="wig-filter" data-filter="colour" style="display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #d8d0c4;background:white"><option value="">All colors</option><option>Natural Black</option><option>Jet Black</option><option>Brown</option><option>Highlighted</option></select></label>
-      <label style="font-size:10px;letter-spacing:1px;text-transform:uppercase">LACE TYPE<select class="wig-filter" data-filter="lace" style="display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #d8d0c4;background:white"><option value="">All lace types</option><option>HD Lace</option><option>Transparent Lace</option><option>Closure</option><option>Frontal</option></select></label>
-      <label style="font-size:10px;letter-spacing:1px;text-transform:uppercase">PRICE<select class="wig-filter" data-filter="price" style="display:block;width:100%;margin-top:8px;padding:11px;border:1px solid #d8d0c4;background:white"><option value="">All prices</option><option value="0-100">Under $100</option><option value="100-200">$100–$200</option><option value="200-300">$200–$300</option><option value="300-999999">$300+</option></select></label>
-    </div>
-    <div style="display:flex;justify-content:flex-end;margin-top:18px"><button type="button" id="clear-filters" class="add" style="width:auto;margin:0;padding:12px 18px">RESET FILTERS</button></div>
-  </div>
-  <p id="result-count" aria-live="polite" style="font-size:10px;letter-spacing:1px;color:#827b70;margin:15px 0 0">Showing 1–4 of 4 wig types</p>
-</div>
-
-<div class="products" id="product-grid">
-<article class="product-card" data-name="The Amina" data-texture="Straight" data-length="22" data-lace="HD Lace" data-colour="Natural Black" data-type="Lace Front" data-price=""><div class="product-image"><span class="badge">Bestseller</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Sleek straight hair inspiration"></div><div class="product-info"><h3>The Amina</h3><p>Silky Straight · 22 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Amina')">Add to bag</button></div></article>
-<article class="product-card" data-name="The Zuri" data-texture="Body Wave" data-length="20" data-lace="Transparent Lace" data-colour="Natural Black" data-type="Glueless" data-price=""><div class="product-image"><span class="badge">New arrival</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Soft curl hair inspiration"></div><div class="product-info"><h3>The Zuri</h3><p>Soft Wave · 20 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Zuri')">Add to bag</button></div></article>
-<article class="product-card" data-name="The Sade" data-texture="Body Wave" data-length="24" data-lace="HD Lace" data-colour="Brown" data-type="Frontal" data-price=""><div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Voluminous hairstyle inspiration"></div><div class="product-info"><h3>The Sade</h3><p>Body Wave · 24 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Sade')">Add to bag</button></div></article>
-<article class="product-card" data-name="The Nia" data-texture="Curly" data-length="18" data-lace="Closure" data-colour="Jet Black" data-type="Closure" data-price=""><div class="product-image"><span class="badge">Signature</span><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="Elegant hair look" onerror="this.src='https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80'"></div><div class="product-info"><h3>The Nia</h3><p>Natural Texture · 18 inches</p><span class="price">$—</span><button class="add" onclick="addToBag('The Nia')">Add to bag</button></div></article>
-</div></section>
-<section class="story" id="story"><div class="story-image"></div><div class="story-copy"><div class="eyebrow">The Valora philosophy</div><h2>Luxury is in<br>the details.</h2><p>At VALORA, beautiful hair is more than a finishing touch. It is a feeling. Our vision is to make choosing your next look feel personal, considered and beautifully simple.</p><a class="button" href="#contact" style="align-self:flex-start">Discover VALORA</a></div></section>
-
+:root{--ink:#171512;--paper:#fbf9f5;--gold:#b99a63;--muted:#827b70}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}.top{background:var(--ink);color:#eee;padding:11px;text-align:center;font-size:10px;letter-spacing:2px}header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5ded2}.brand{font:30px Georgia;letter-spacing:6px}.brand small{display:block;text-align:center;font:8px Arial;letter-spacing:2px;color:var(--muted)}header a{font-size:11px} .hero{padding:75px 8%;color:white;background:linear-gradient(90deg,#171512dd,#17151222),url('product-03.jpg') center/cover;min-height:390px}.hero h1{font:58px Georgia;margin:18px 0}.hero p{max-width:430px;line-height:1.8}.section{padding:65px 6%}.heading{text-align:center}.heading h2{font:42px Georgia}.heading p{color:var(--muted);font-size:12px}.tools{max-width:1100px;margin:25px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.tools label{font-size:10px;letter-spacing:1px}.tools input,.tools select{display:block;width:100%;padding:12px;margin-top:7px;border:1px solid #ddd;background:white}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card img{width:100%;height:300px;object-fit:cover;background:#eee}.info{padding:12px 2px}.info h3{font:19px Georgia;margin:4px 0 8px}.info p,.info small{font-size:11px;color:var(--muted);line-height:1.6}.price{color:var(--ink)!important}.info button{width:100%;padding:12px;background:transparent;border:1px solid var(--ink);letter-spacing:1px;font-size:9px}.notice{text-align:center;background:#eee6da;padding:35px 15px;line-height:1.8;font-size:12px}footer{background:var(--ink);color:white;text-align:center;padding:35px;font:24px Georgia;letter-spacing:5px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.grid{gap:10px}.card img{height:220px}.hero h1{font-size:46px}}
+</style></head><body><div class="top">COMPLIMENTARY LUXURY PACKAGING ON EVERY ORDER</div><header><div class="brand">VALORA<small>THE ART OF LUXURY HAIR</small></div><nav style="display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end"><a href="#shop">SHOP</a><a href="#creator-application">CREATOR APPLICATION</a><a href="#contact">CONTACT</a></nav></header><section class="hero"><div class="eyebrow">A NEW STANDARD IN HAIR LUXURY</div><h1>Beauty, in<br>every strand.</h1><p>Thoughtfully selected wigs designed to make every look feel effortless, elevated and entirely yours.</p></section><section class="section" id="shop"><div class="heading"><h2>The Wig Collection</h2><p>Filter by colour, texture, length and lace type. Select a style to request your personalised quotation.</p></div>
+<div class="tools"><label>SEARCH<input id="search" placeholder="Search wig styles"></label><label>COLOUR<select id="colour"><option value="">All colours</option><option>Natural Black</option><option>Burgundy</option><option>Copper</option><option>Multiple colours</option></select></label><label>TEXTURE<select id="texture"><option value="">All textures</option><option>Straight</option><option>Body Wave</option><option>Deep Wave</option><option>Curly</option><option>Kinky</option><option>Water Wave</option></select></label><label>LENGTH<select id="length"><option value="">All lengths</option><option>10–14</option><option>22–26</option></select></label><label>LACE TYPE<select id="lace"><option value="">All lace types</option><option>5×5 Closure</option><option>13×4 Lace Front</option><option>Headband</option><option>Lace type on request</option></select></label></div>
+<div class="grid" id="grid"><article class="card" data-name="copper pixie cut wig" data-texture="Curly" data-length="10–14" data-colour="Copper" data-lace="Lace type on request">
+<img src="product-01.jpg" alt="Copper Pixie Cut Wig" loading="lazy"><div class="info"><h3>Copper Pixie Cut Wig</h3><p>Short textured copper curls</p><small>Curly · 10–14 inches · Copper · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Copper Pixie Cut Wig')">ADD TO BAG</button></div></article><article class="card" data-name="deep curly wig" data-texture="Curly" data-length="22–26" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-02.jpg" alt="Deep Curly Wig" loading="lazy"><div class="info"><h3>Deep Curly Wig</h3><p>Long, voluminous defined curls</p><small>Curly · 22–26 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Deep Curly Wig')">ADD TO BAG</button></div></article><article class="card" data-name="bone straight wig" data-texture="Straight" data-length="22–26" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-03.jpg" alt="Bone Straight Wig" loading="lazy"><div class="info"><h3>Bone Straight Wig</h3><p>Long, sleek straight hair</p><small>Straight · 22–26 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Bone Straight Wig')">ADD TO BAG</button></div></article><article class="card" data-name="burgundy layered body wave wig" data-texture="Body Wave" data-length="22–26" data-colour="Burgundy" data-lace="Lace type on request">
+<img src="product-04.jpg" alt="Burgundy Layered Body Wave Wig" loading="lazy"><div class="info"><h3>Burgundy Layered Body Wave Wig</h3><p>Burgundy waves with side fringe</p><small>Body Wave · 22–26 inches · Burgundy · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Burgundy Layered Body Wave Wig')">ADD TO BAG</button></div></article><article class="card" data-name="kinky curly wig" data-texture="Kinky" data-length="22–26" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-05.jpg" alt="Kinky Curly Wig" loading="lazy"><div class="info"><h3>Kinky Curly Wig</h3><p>Full, voluminous kinky curls</p><small>Kinky · 22–26 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Kinky Curly Wig')">ADD TO BAG</button></div></article><article class="card" data-name="curly bob wig" data-texture="Curly" data-length="10–14" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-06.jpg" alt="Curly Bob Wig" loading="lazy"><div class="info"><h3>Curly Bob Wig</h3><p>Short bob with defined curls</p><small>Curly · 10–14 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Curly Bob Wig')">ADD TO BAG</button></div></article><article class="card" data-name="loose deep wave wig" data-texture="Deep Wave" data-length="22–26" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-07.jpg" alt="Loose Deep Wave Wig" loading="lazy"><div class="info"><h3>Loose Deep Wave Wig</h3><p>Long, flowing loose curls</p><small>Deep Wave · 22–26 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Loose Deep Wave Wig')">ADD TO BAG</button></div></article><article class="card" data-name="sleek bob wig collection" data-texture="Straight" data-length="10–14" data-colour="Multiple colours" data-lace="Lace type on request">
+<img src="product-08.jpg" alt="Sleek Bob Wig Collection" loading="lazy"><div class="info"><h3>Sleek Bob Wig Collection</h3><p>Sleek bob styles shown in multiple colours</p><small>Straight · 10–14 inches · Multiple colours · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Sleek Bob Wig Collection')">ADD TO BAG</button></div></article><article class="card" data-name="deep curly bob wig" data-texture="Deep Curly" data-length="10–14" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-09.jpg" alt="Deep Curly Bob Wig" loading="lazy"><div class="info"><h3>Deep Curly Bob Wig</h3><p>Short, voluminous curly bob</p><small>Deep Curly · 10–14 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Deep Curly Bob Wig')">ADD TO BAG</button></div></article><article class="card" data-name="water wave wig" data-texture="Water Wave" data-length="22–26" data-colour="Natural Black" data-lace="Lace type on request">
+<img src="product-10.jpg" alt="Water Wave Wig" loading="lazy"><div class="info"><h3>Water Wave Wig</h3><p>Long, flowing wave pattern</p><small>Water Wave · 22–26 inches · Natural Black · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Water Wave Wig')">ADD TO BAG</button></div></article><article class="card" data-name="5×5 closure deep curly wig" data-texture="Deep Curly" data-length="22–26" data-colour="Natural Black" data-lace="5×5 Closure">
+<img src="product-11.jpg" alt="5×5 Closure Deep Curly Wig" loading="lazy"><div class="info"><h3>5×5 Closure Deep Curly Wig</h3><p>Deep curly texture</p><small>Deep Curly · 22–26 inches · Natural Black · 5×5 Closure</small><p class="price">Price on request · USD ($)</p><button onclick="add('5×5 Closure Deep Curly Wig')">ADD TO BAG</button></div></article><article class="card" data-name="13×4 lace front afro kinky wig" data-texture="Kinky" data-length="22–26" data-colour="Natural Black" data-lace="13×4 Lace Front">
+<img src="product-12.jpg" alt="13×4 Lace Front Afro Kinky Wig" loading="lazy"><div class="info"><h3>13×4 Lace Front Afro Kinky Wig</h3><p>Full afro-kinky texture</p><small>Kinky · 22–26 inches · Natural Black · 13×4 Lace Front</small><p class="price">Price on request · USD ($)</p><button onclick="add('13×4 Lace Front Afro Kinky Wig')">ADD TO BAG</button></div></article><article class="card" data-name="headband curly wig" data-texture="Curly" data-length="22–26" data-colour="Natural Black" data-lace="Headband">
+<img src="product-13.jpg" alt="Headband Curly Wig" loading="lazy"><div class="info"><h3>Headband Curly Wig</h3><p>Curly texture with headband</p><small>Curly · 22–26 inches · Natural Black · Headband</small><p class="price">Price on request · USD ($)</p><button onclick="add('Headband Curly Wig')">ADD TO BAG</button></div></article><article class="card" data-name="burgundy layered straight wig" data-texture="Straight" data-length="22–26" data-colour="Burgundy" data-lace="Lace type on request">
+<img src="product-14.jpg" alt="Burgundy Layered Straight Wig" loading="lazy"><div class="info"><h3>Burgundy Layered Straight Wig</h3><p>Long burgundy layered straight style</p><small>Straight · 22–26 inches · Burgundy · Lace type on request</small><p class="price">Price on request · USD ($)</p><button onclick="add('Burgundy Layered Straight Wig')">ADD TO BAG</button></div></article></div></section>
 <section class="section" id="creator-application" style="background:#f5f0e8">
-  <div class="section-head">
-    <div class="eyebrow">WELCOME LOVELIES</div>
-    <h2>Creator application</h2>
-    <p>Please complete the application below. We will review your submission and contact you if selected. Please provide only information needed to review your application and arrange creator logistics.</p>
+  <div class="heading">
+    <div style="font-size:10px;letter-spacing:3px;color:#b99a63">WELCOME TO VALORA</div>
+    <h2>Creator Application</h2>
+    <p>Tell us about yourself and why you would love to collaborate with VALORA.</p>
   </div>
-  <form id="creator-form" style="max-width:760px;margin:0 auto;display:grid;gap:20px">
-    <label>1. First and last name *<input required name="name" placeholder="First and last name" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <label>2. Email address *<input required type="email" name="email" placeholder="Email address" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <fieldset style="border:0;padding:0;margin:0"><legend>3. Home address for shipping *</legend><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px"><input required name="street" placeholder="Street Name" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="city" placeholder="City" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="state" placeholder="State" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="zip" placeholder="ZIP Code" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"></div></fieldset>
-    <label>4. Phone number *<input required type="tel" name="phone" placeholder="Phone number" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <label>5. TikTok username *<input required name="tiktok" placeholder="TikTok username" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <fieldset style="border:0;padding:0;margin:0"><legend>6. Preferred payment schedule *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="schedule" value="Weekly"> Weekly</label><label style="display:inline-flex;gap:8px"><input type="radio" name="schedule" value="Monthly"> Monthly</label></fieldset>
-    <label>7. Who referred you? *<input required name="referral" placeholder="Who referred you?" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <fieldset style="border:0;padding:0;margin:0"><legend>8. Any previous experience? *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="experience" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="experience" value="No"> No</label></fieldset>
-    <fieldset style="border:0;padding:0;margin:0"><legend>9. How’d you like to receive payment? *</legend><label style="display:inline-flex;gap:8px;margin-top:12px"><input required type="radio" name="payment" value="Paycheck"> Paycheck</label></fieldset>
-    <label>10.Actual bank name (local banks not money apps) examples Chase bank, Wells Fargo, usaa or any credit union.? *<input required name="bank" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
-    <fieldset style="border:0;padding:0;margin:0"><legend>11. By posting our brand items, you agree to use only approved materials in their original form, give clear credit to our brand, and use them solely for promotional purposes. Do not imply endorsement, share sensitive content, or use our items inappropriately. We reserve the right to revoke usage at any time, and posting signifies your agreement to these terms. *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="terms" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="terms" value="No"> No</label></fieldset>
-    <label>12. Why are you the best fit for us? *<textarea required name="fit" rows="4" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
-    <label>13. Mention 3 preferred hairs and colors *<textarea required name="preferences" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
-    <label>14. Do you have any questions? If you do, write it out here.<textarea name="questions" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
-    <button class="button" type="submit" style="justify-self:start">Submit application</button>
+  <form id="creator-form" style="max-width:760px;margin:30px auto 0;display:grid;gap:16px">
+    <label>1. First and last name *<input required name="name" autocomplete="name" placeholder="Your full name"></label>
+    <label>2. Email address *<input required type="email" name="email" autocomplete="email" placeholder="Your email address"></label>
+    <label>3. City and state/country *<input required name="location" placeholder="City, state or country"></label>
+    <label>4. Phone number *<input required type="tel" name="phone" autocomplete="tel" placeholder="Phone number"></label>
+    <label>5. TikTok username *<input required name="tiktok" placeholder="@username"></label>
+    <label>6. Instagram username<input name="instagram" placeholder="@username (optional)"></label>
+    <label>7. Preferred contact method *
+      <select required name="contact_method"><option value="">Choose one</option><option>Email</option><option>Phone</option><option>Instagram</option></select>
+    </label>
+    <label>8. Who referred you to VALORA? *<input required name="referral" placeholder="Name or how you found us"></label>
+    <fieldset><legend>9. Do you have previous brand-creator experience? *</legend>
+      <label class="choice"><input required type="radio" name="experience" value="Yes"> Yes</label>
+      <label class="choice"><input type="radio" name="experience" value="No"> No</label>
+    </fieldset>
+    <label>10. Share your social media profile links *<textarea required name="social_links" rows="3" placeholder="Paste your public profile links"></textarea></label>
+    <label>11. What type of content do you create? *<textarea required name="content_type" rows="3" placeholder="For example: beauty, hair tutorials, lifestyle, reviews"></textarea></label>
+    <label>12. Why would you be a good fit for VALORA? *<textarea required name="fit" rows="4"></textarea></label>
+    <label>13. List three VALORA wig styles, textures or colours you are interested in. *<textarea required name="preferences" rows="3"></textarea></label>
+    <label>14. Do you have any questions or anything else you would like us to know?<textarea name="questions" rows="3"></textarea></label>
+    <fieldset><legend>Creator collaboration guidelines *</legend>
+      <p style="font-size:12px;line-height:1.7;color:#827b70">I agree to discuss and follow the campaign brief, disclose sponsored content where required, credit VALORA accurately, and obtain approval before using VALORA brand assets outside the agreed collaboration.</p>
+      <label class="choice"><input required type="checkbox" name="guidelines" value="Agreed"> I agree</label>
+    </fieldset>
+    <button type="submit" style="padding:15px 24px;background:#b99a63;border:1px solid #b99a63;letter-spacing:1.5px;font-size:10px;justify-self:start">SUBMIT APPLICATION</button>
+    <p id="creator-status" role="status" style="font-size:12px;color:#827b70"></p>
+    <p style="font-size:11px;line-height:1.6;color:#827b70">Application submissions will only reach VALORA after a form service is connected. Do not enter bank account numbers, passwords or other financial credentials in this application.</p>
   </form>
 </section>
+<style>
+#creator-form>label{display:block;font-size:12px}
+#creator-form input:not([type=radio]):not([type=checkbox]),#creator-form textarea,#creator-form select{display:block;width:100%;padding:13px;margin-top:7px;border:1px solid #cfc4b3;background:#fbf9f5;font:13px Arial}
+#creator-form fieldset{border:0;padding:0;margin:0}
+#creator-form legend{font-size:12px;font-weight:600;margin-bottom:8px}
+#creator-form .choice{display:inline-flex;align-items:center;gap:7px;margin:6px 18px 0 0;font-size:12px}
+</style>
 
-<section class="newsletter" id="contact"><div class="eyebrow">Stay in the know</div><h2>Letters from VALORA</h2><p>Be first to discover new arrivals, exclusive edits and beauty notes.</p><form class="signup" onsubmit="event.preventDefault();alert('Thank you for your interest. Newsletter signup will be connected before launch.');"><input type="email" placeholder="Your email address" required><button type="submit">SIGN UP</button></form></section>
-</main>
-<footer><div class="footer-top"><div class="footer-brand-wrap"><div class="footer-brand">VALORA</div><p style="font-size:9px;letter-spacing:2px;color:#b99a63">THE ART OF LUXURY HAIR</p></div><div class="footer-col"><h4>Explore</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a></div><div class="footer-col"><h4>Client care</h4><a href="#contact">Contact us</a><a href="#contact">Shipping & returns</a><a href="#contact">Wig care guide</a></div><div class="footer-col"><h4>Connect</h4><a href="#contact">Instagram</a><a href="#contact">Creator enquiries</a></div></div><div class="copyright">© 2026 VALORA. ALL RIGHTS RESERVED.</div></footer>
-<div class="drawer" id="drawer" onclick="if(event.target===this)closeDrawer()"><div class="drawer-panel"><div class="drawer-head"><h3>Your Shopping Bag</h3><button class="close" onclick="closeDrawer()">×</button></div><div id="cart-items"><p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p></div><div class="cart-total"><strong>Subtotal</strong><strong id="subtotal">—</strong></div><button class="checkout" onclick="alert('Checkout and secure payment will be connected before launch.')">CONTINUE TO CHECKOUT</button></div></div>
+<section class="notice"><strong>PRICE ON REQUEST · USD ($)</strong><br>Displayed prices are not fixed selling prices. Add your preferred styles to your bag and contact VALORA for a personalised quotation.</section><footer>VALORA</footer>
 <script>
-let cart=[];
-function addToBag(name){cart.push(name);document.getElementById('bag-count').textContent=cart.length;renderCart();openDrawer()}
-function renderCart(){const el=document.getElementById('cart-items');if(!cart.length){el.innerHTML='<p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p>';return}el.innerHTML=cart.map((n,i)=>`<div class="cart-item"><div><strong>${n}</strong><p style="color:#827b70">Price to be confirmed</p><button onclick="removeItem(${i})" style="border:0;background:none;text-decoration:underline;padding:0;font-size:10px">Remove</button></div></div>`).join('');}
-function removeItem(i){cart.splice(i,1);document.getElementById('bag-count').textContent=cart.length;renderCart()}
-function openDrawer(){document.getElementById('drawer').classList.add('open')}
-function closeDrawer(){document.getElementById('drawer').classList.remove('open')}
-function toggleHeart(btn){btn.classList.toggle('active');btn.textContent=btn.classList.contains('active')?'♥':'♡'}
-document.getElementById('creator-form').addEventListener('submit',function(e){e.preventDefault();alert('Your application form is ready, but submissions are not connected yet. We will connect it to your application inbox before launch.');});
-
-const filterPanel=document.getElementById('filter-panel');
-document.getElementById('filter-toggle').addEventListener('click',()=>{filterPanel.style.display=filterPanel.style.display==='none'?'block':'none'});
-function applyWigFilters(){
- const cards=[...document.querySelectorAll('#product-grid .product-card')];
- const q=document.getElementById('wig-search').value.trim().toLowerCase();
- const selected={};document.querySelectorAll('.wig-filter').forEach(s=>selected[s.dataset.filter]=s.value);
- let visible=0;
- cards.forEach(card=>{
-  const text=(card.dataset.name+' '+card.dataset.texture+' '+card.dataset.length+' '+card.dataset.lace+' '+card.dataset.colour).toLowerCase();
-  const length=Number(card.dataset.length);
-  const lengthGroup=length<=14?'10–14':length<=20?'16–20':length<=26?'22–26':'28–32';
-  const price=card.dataset.price===''?null:Number(card.dataset.price);
-  let show=text.includes(q);
-  if(selected.length && lengthGroup!==selected.length)show=false;
-  if(selected.texture && card.dataset.texture!==selected.texture)show=false;
-  if(selected.colour && card.dataset.colour!==selected.colour)show=false;
-  if(selected.lace && card.dataset.lace!==selected.lace)show=false;
-  if(selected.price){
-   if(price===null)show=false;
-   else {const [low,high]=selected.price.split('-').map(Number);if(price<low || price>high)show=false;}
-  }
-  card.style.display=show?'':'none';if(show)visible++;
- });
- document.getElementById('result-count').textContent=visible?`Showing 1–${visible} of ${cards.length} wig types`:`Showing 0 of ${cards.length} wig types`;
-}
-document.querySelectorAll('.wig-filter').forEach(s=>s.addEventListener('change',applyWigFilters));
-document.getElementById('wig-search').addEventListener('input',applyWigFilters);
-document.getElementById('clear-filters').addEventListener('click',()=>{
- document.querySelectorAll('.wig-filter').forEach(s=>s.value='');
- document.getElementById('wig-search').value='';applyWigFilters();
+document.getElementById('creator-form').addEventListener('submit',function(e){
+ e.preventDefault();
+ document.getElementById('creator-status').textContent='Your form is ready, but online submissions are not connected yet. Connect a form endpoint before accepting applications.';
 });
-applyWigFilters();
-
-</script>
-</body></html>
+let bag=[];function add(n){bag.push(n);alert(n+' added to your selection. Pricing is confirmed by personalised quotation in USD.');}
+function filter(){let q=search.value.toLowerCase(),c=colour.value,t=texture.value,l=length.value,la=lace.value;document.querySelectorAll('.card').forEach(x=>{let ok=x.dataset.name.includes(q)&&(!c||x.dataset.colour===c)&&(!t||x.dataset.texture===t)&&(!l||x.dataset.length===l)&&(!la||x.dataset.lace===la);x.style.display=ok?'':'none'})}
+['search','colour','texture','length','lace'].forEach(id=>document.getElementById(id).addEventListener(id==='search'?'input':'change',filter));
+</script></body></html>
