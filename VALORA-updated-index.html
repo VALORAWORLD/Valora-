@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171512">
+<title>VALORA — The Art of Luxury Hair</title>
+<style>
+:root{--ink:#171512;--cream:#f5f0e8;--paper:#fbf9f5;--gold:#b99a63;--muted:#827b70;--line:#e5ded2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.announcement{background:var(--ink);color:#e9ddc8;text-align:center;padding:10px 16px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fbf9f5;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.brand{font-family:Georgia,serif;font-size:31px;letter-spacing:6px;font-weight:400}.brand small{display:block;font-family:Arial,sans-serif;font-size:7px;letter-spacing:3px;text-align:center;margin-top:4px;color:var(--muted)}
+nav{display:flex;gap:30px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}nav a:hover,.text-link:hover{color:var(--gold)}
+.header-actions{display:flex;gap:18px;font-size:11px;letter-spacing:1px}.icon-btn{border:0;background:none;padding:5px;color:var(--ink)}
+.menu-toggle{display:none;border:0;background:none;font-size:22px}
+.hero{min-height:590px;background:linear-gradient(90deg,rgba(15,13,11,.78),rgba(15,13,11,.12)),url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=2000&q=85') center 36%/cover;display:flex;align-items:center;padding:70px 9%;color:#fff}
+.hero-copy{max-width:490px}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,82px);font-weight:400;line-height:1.02;margin:20px 0}.hero p{font-size:13px;line-height:1.9;color:#eee7dc;max-width:390px}.button{display:inline-block;background:var(--gold);color:#171512;border:1px solid var(--gold);padding:16px 27px;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-top:22px;transition:.2s}.button:hover{background:transparent;color:var(--gold)}
+.section{padding:86px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{color:var(--gold)}h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,48px);margin:12px 0}.section-head p{font-size:12px;color:var(--muted);line-height:1.8}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{height:360px;position:relative;overflow:hidden;background:#ddd}.category img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.category:hover img{transform:scale(1.04)}.category:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.category-label{position:absolute;z-index:1;bottom:25px;left:25px;color:#fff}.category-label span{font-size:9px;letter-spacing:2px;text-transform:uppercase}.category-label h3{font-family:Georgia,serif;font-size:29px;font-weight:400;margin:7px 0}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product-card{position:relative}.product-image{height:310px;background:#eee8df;position:relative;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product-card:hover img{transform:scale(1.035)}.badge{position:absolute;top:13px;left:13px;background:#fbf9f5;padding:7px 9px;font-size:8px;letter-spacing:1px;text-transform:uppercase}.heart{position:absolute;top:10px;right:10px;border:0;border-radius:50%;width:32px;height:32px;background:#fbf9f5;font-size:17px}.heart.active{color:#a34d4d}.product-info{padding:15px 2px}.product-info h3{font-family:Georgia,serif;font-size:19px;font-weight:400;margin:0 0 7px}.product-info p{font-size:10px;letter-spacing:1px;color:var(--muted);margin:0 0 10px}.price{font-size:12px;letter-spacing:1px}.add{display:block;width:100%;margin-top:12px;padding:12px;background:transparent;border:1px solid var(--ink);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.add:hover{background:var(--ink);color:#fff}
+.story{display:grid;grid-template-columns:1fr 1fr;min-height:480px;background:var(--cream)}.story-image{min-height:420px;background:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85') center/cover}.story-copy{padding:70px 12%;display:flex;flex-direction:column;justify-content:center}.story-copy p{font-size:12px;line-height:2;color:var(--muted);max-width:430px}
+.newsletter{text-align:center;background:#eae2d5;padding:70px 20px}.newsletter p{font-size:12px;color:var(--muted)}.signup{display:flex;max-width:440px;margin:25px auto 0}.signup input{flex:1;min-width:0;padding:15px;border:1px solid #cfc4b3;background:transparent;font-size:11px}.signup button{border:0;background:var(--ink);color:#fff;padding:0 20px;font-size:9px;letter-spacing:1px}
+footer{background:var(--ink);color:#eee7dc;padding:55px 7% 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-brand{font-family:Georgia,serif;font-size:29px;letter-spacing:5px}.footer-col h4{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:400}.footer-col a,.footer-col p{display:block;font-size:11px;color:#c5bdb1;line-height:2.2}.copyright{border-top:1px solid #39352e;margin-top:40px;padding-top:20px;font-size:9px;color:#9b9387;letter-spacing:1px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;justify-content:flex-end}.drawer.open{display:flex}.drawer-panel{width:min(420px,92vw);background:var(--paper);height:100%;padding:28px;overflow:auto}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h3{font-family:Georgia,serif;font-weight:400;font-size:25px}.close{border:0;background:none;font-size:24px}.cart-item{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);font-size:12px}.cart-item img{width:76px;height:90px;object-fit:cover}.cart-total{display:flex;justify-content:space-between;margin-top:24px;font-size:13px}.checkout{width:100%;background:var(--ink);color:#fff;border:0;padding:16px;margin-top:20px;font-size:10px;letter-spacing:2px}
+@media(max-width:850px){nav{gap:14px}.products{grid-template-columns:repeat(2,1fr)}.product-image{height:280px}.category{height:300px}}
+@media(max-width:620px){header{height:70px;padding:0 5%}.brand{font-size:25px}.brand small{font-size:6px}.menu-toggle{display:block}.header-actions{gap:9px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;border-bottom:1px solid var(--line)}nav.show{display:flex}.hero{min-height:540px;padding:55px 7%;background-position:58% center}.hero-copy{max-width:330px}.section{padding:65px 5%}.categories{grid-template-columns:1fr;gap:14px}.category{height:330px}.products{gap:12px}.product-image{height:220px}.product-info h3{font-size:17px}.story{grid-template-columns:1fr}.story-image{min-height:330px}.story-copy{padding:55px 8%}.footer-top{display:grid;grid-template-columns:1fr 1fr}.footer-brand-wrap{grid-column:1/-1}.signup button{padding:0 12px}}
+
+/* VALORA wig wardrobe */
+.wig-wardrobe{max-width:1180px;margin:0 auto}
+.wig-wardrobe .wardrobe-title{font-family:Georgia,serif;font-size:clamp(34px,5vw,52px);margin:10px 0}
+.wig-wardrobe .wardrobe-kicker{color:var(--gold);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+.wig-count{font-size:17px;margin:8px 0 28px}
+.style-chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.style-chip{border:1px solid #c9bb94;background:#fff;border-radius:28px;padding:11px 17px;color:#3986b7}
+.style-chip.active{background:#171512;color:#c9aa68}
+.filter-box{background:#fffdf8;border-radius:22px;padding:22px;margin:20px 0 28px;display:grid;grid-template-columns:1fr;gap:16px}
+.filter-box label{font-size:13px;font-weight:bold}
+.filter-box select,.product-choice{display:block;width:100%;margin-top:9px;padding:14px;border:1px solid #c9bb94;border-radius:13px;background:#fffdf8;color:#222;font-size:14px}
+.reset-filters{border:0;background:transparent;font-weight:bold;padding:5px 10px;text-decoration:none}
+.wardrobe-search{width:100%;max-width:300px;padding:14px 18px;border:1px solid #8e7549;border-radius:30px;background:#191919;color:#fff}
+.wardrobe-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.wardrobe-card{background:#fffdf8;border-radius:24px;padding:12px;box-shadow:0 5px 18px #00000012;min-width:0}
+.wardrobe-card .product-image{height:260px;border-radius:18px;background:#f2eee6;display:flex;align-items:center;justify-content:center}
+.wardrobe-card .product-image img{width:100%;height:100%;object-fit:contain}
+.wardrobe-card .lace-pill{display:block;background:#eadbb4;border-radius:22px;padding:8px 10px;font-size:12px;margin-top:8px}
+.wardrobe-card .lace-name{font-size:12px;letter-spacing:2px;color:#927b43;font-weight:bold;margin:8px 0}
+.wardrobe-card .product-info{padding:8px 2px}
+.wardrobe-card .product-info h3{font-family:Arial,sans-serif;font-size:18px;font-weight:bold}
+.wardrobe-card .product-info p{font-size:14px;letter-spacing:0;line-height:1.5}
+.wardrobe-card .price{font-family:Georgia,serif;font-size:27px;font-weight:bold}
+.wardrobe-card .add{border:0;border-radius:28px;background:#b99a52;color:#171512;font-size:13px;font-weight:bold;padding:14px}
+.wardrobe-card .add:hover{background:#171512;color:#fff}
+@media(max-width:620px){.wardrobe-card .product-image{height:210px}.filter-box{padding:18px}.wardrobe-search{max-width:none}}
+
+</style>
+</head>
+<body>
+<div class="announcement">Complimentary luxury packaging on every order</div>
+<header>
+<button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<a class="brand" href="#">VALORA<small>THE ART OF LUXURY HAIR</small></a>
+<nav><a href="#">Home</a><a href="#shop">Shop All</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#creator-application">Creator application</a><a href="#contact">Contact</a></nav>
+<div class="header-actions"><button class="icon-btn" onclick="alert('Search will be added in the next build step.')">SEARCH</button><button class="icon-btn" onclick="openDrawer()">BAG (<span id="bag-count">0</span>)</button></div>
+</header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">A new standard in hair luxury</div><h1>Beauty, in<br>every strand.</h1><p>Discover thoughtfully selected wigs designed to make every look feel effortless, elevated and entirely yours.</p><a class="button" href="#shop">Explore the collection</a></div></section>
+<section class="section" id="collections"><div class="section-head"><div class="eyebrow">Discover your signature</div><h2>The Collections</h2><p>Considered textures. Beautiful movement. A look for every version of you.</p></div>
+<div class="categories">
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Long sleek hair look"><div class="category-label"><span>Polished & timeless</span><h3>Sleek & Straight</h3></div></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80" alt="Soft waves hairstyle"><div class="category-label"><span>Soft, effortless volume</span><h3>Waves & Curls</h3></div></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=80" alt="Luxury beauty portrait" onerror="this.src='https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80'"><div class="category-label"><span>Seamless finish</span><h3>Lace Essentials</h3></div></a>
+</div></section>
+
+<section class="section" id="shop" style="background:#f5f0e8">
+ <div class="wig-wardrobe">
+  <div class="wardrobe-kicker">CURATED FOR YOUR NEXT HAIR TRANSFORMATION</div>
+  <h2 class="wardrobe-title">The wig wardrobe</h2>
+  <div class="wig-count" id="result-count">Showing 1–14 of 14 wig types</div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+   <input class="wardrobe-search" id="wig-search" type="search" placeholder="Search 14 wig types" aria-label="Search wigs">
+   <button type="button" class="reset-filters" id="clear-filters">Reset filters</button>
+  </div>
+  <div class="style-chips"><button type="button" class="style-chip active" data-style="All styles">All styles</button><button type="button" class="style-chip" data-style="Pixie Cut">Pixie Cut</button><button type="button" class="style-chip" data-style="Pixie Curls">Pixie Curls</button><button type="button" class="style-chip" data-style="Bone Straight">Bone Straight</button><button type="button" class="style-chip" data-style="Body Wave">Body Wave</button><button type="button" class="style-chip" data-style="Deep Wave">Deep Wave</button><button type="button" class="style-chip" data-style="Water Wave">Water Wave</button><button type="button" class="style-chip" data-style="Loose Wave">Loose Wave</button><button type="button" class="style-chip" data-style="Kinky Curly">Kinky Curly</button><button type="button" class="style-chip" data-style="Kinky Straight">Kinky Straight</button><button type="button" class="style-chip" data-style="Jerry Curl">Jerry Curl</button><button type="button" class="style-chip" data-style="Loose Deep Waves">Loose Deep Waves</button><button type="button" class="style-chip" data-style="Straight Bob">Straight Bob</button><button type="button" class="style-chip" data-style="Curly Bob">Curly Bob</button><button type="button" class="style-chip" data-style="Burmese Curly">Burmese Curly</button><button type="button" class="style-chip" data-style="Bob Wig">Bob Wig</button><button type="button" class="style-chip" data-style="Jerry Straight">Jerry Straight</button><button type="button" class="style-chip" data-style="Deep Curly">Deep Curly</button><button type="button" class="style-chip" data-style="Afro Kinky">Afro Kinky</button></div>
+  <div class="filter-box">
+   <label>LENGTH<select class="wig-filter" data-filter="length"><option value="">Any length</option><option value="8">8 inch</option><option value="12">12 inch</option><option value="14">14 inch</option><option value="16">16 inch</option><option value="20">20 inch</option><option value="24">24 inch</option><option value="30">30 inch</option><option value="34">34 inch</option></select></label>
+   <label>TEXTURE<select class="wig-filter" data-filter="texture"><option value="">Any texture</option><option>Pixie Cut</option><option>Pixie Curls</option><option>Bone Straight</option><option>Body Wave</option><option>Deep Wave</option><option>Water Wave</option><option>Loose Wave</option><option>Kinky Curly</option><option>Kinky Straight</option><option>Jerry Curl</option><option>Loose Deep Waves</option><option>Straight Bob</option><option>Curly Bob</option><option>Burmese Curly</option><option>Bob Wig</option><option>Jerry Straight</option><option>Deep Curly</option><option>Afro Kinky</option></select></label>
+   <label>COLOR<select class="wig-filter" data-filter="colour"><option value="">Any color</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Copper Orange</option><option>Pink</option><option>Blonde</option></select></label>
+   <label>LACE TYPE<select class="wig-filter" data-filter="lace"><option value="">Any lace type</option><option>HD Lace</option><option>Transparent Lace</option><option>5x5 Closure</option><option>4x4 Closure</option><option>13x4 Lace Front</option></select></label>
+   <label>PRICE<select class="wig-filter" data-filter="price"><option value="">Any price</option><option value="0-150">Under $150</option><option value="150-200">$150–$200</option><option value="200-250">$200–$250</option><option value="250-300">$250–$300</option><option value="300-9999">$300+</option></select></label>
+  </div>
+  <div class="wardrobe-products" id="product-grid">
+   
+<article class="wardrobe-card product-card" data-name="Pixie Cut" data-texture="Pixie Cut" data-length="8" data-lace="HD Lace" data-colour="Natural Black" data-price="191">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Pixie Cut wig product photograph"></div>
+ <span class="lace-pill">HD Lace</span><div class="lace-name">HD LACE</div>
+ <div class="product-info"><h3>Pixie Cut</h3><p>Pixie Cut<br>• Natural Black · 8 inch</p><div class="price">$191</div>
+ <select class="product-choice" aria-label="Choose colour for Pixie Cut"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Pixie Cut"><option>8 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Pixie Cut', 191)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Pixie Curls" data-texture="Pixie Curls" data-length="12" data-lace="Transparent Lace" data-colour="Espresso" data-price="222">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Pixie Curls wig product photograph"></div>
+ <span class="lace-pill">Transparent Lace</span><div class="lace-name">TRANSPARENT LACE</div>
+ <div class="product-info"><h3>Pixie Curls</h3><p>Pixie Curls<br>• Espresso · 12 inch</p><div class="price">$222</div>
+ <select class="product-choice" aria-label="Choose colour for Pixie Curls"><option>Espresso</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Pixie Curls"><option>12 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Pixie Curls', 222)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Bone Straight" data-texture="Bone Straight" data-length="16" data-lace="Lace type to be confirmed" data-colour="Natural Black" data-price="139">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Bone Straight wig product photograph"></div>
+ <span class="lace-pill">Lace type to be confirmed</span><div class="lace-name">LACE TYPE TO BE CONFIRMED</div>
+ <div class="product-info"><h3>Bone Straight</h3><p>Bone Straight<br>• Natural Black · 16 inch</p><div class="price">$139</div>
+ <select class="product-choice" aria-label="Choose colour for Bone Straight"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Bone Straight"><option>16 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Bone Straight', 139)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Body Wave" data-texture="Body Wave" data-length="20" data-lace="5x5 Closure" data-colour="Burgundy" data-price="283">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="Body Wave wig product photograph"></div>
+ <span class="lace-pill">5x5 Closure</span><div class="lace-name">5X5 CLOSURE</div>
+ <div class="product-info"><h3>Body Wave</h3><p>Body Wave<br>• Burgundy · 20 inch</p><div class="price">$283</div>
+ <select class="product-choice" aria-label="Choose colour for Body Wave"><option>Burgundy</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Body Wave"><option>20 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Body Wave', 283)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Deep Wave" data-texture="Deep Wave" data-length="" data-lace="13x4 Lace Front" data-colour="Natural Black" data-price="314">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Deep Wave wig product photograph"></div>
+ <span class="lace-pill">13x4 Lace Front</span><div class="lace-name">13X4 LACE FRONT</div>
+ <div class="product-info"><h3>Deep Wave</h3><p>Deep Wave<br>• Natural Black · Length to be confirmed</p><div class="price">$314</div>
+ <select class="product-choice" aria-label="Choose colour for Deep Wave"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Deep Wave"><option>Length to be confirmed</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Deep Wave', 314)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Water Wave" data-texture="Water Wave" data-length="5" data-lace="HD Lace" data-colour="Natural Black" data-price="129">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Water Wave wig product photograph"></div>
+ <span class="lace-pill">HD Lace</span><div class="lace-name">HD LACE</div>
+ <div class="product-info"><h3>Water Wave</h3><p>Water Wave<br>• Natural Black · 5x5</p><div class="price">$129</div>
+ <select class="product-choice" aria-label="Choose colour for Water Wave"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Water Wave"><option>5x5</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Water Wave', 129)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Loose Deep Waves" data-texture="Loose Deep Waves" data-length="34" data-lace="HD Lace" data-colour="Black" data-price="349">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="Loose Deep Waves wig product photograph"></div>
+ <span class="lace-pill">HD Lace</span><div class="lace-name">HD LACE</div>
+ <div class="product-info"><h3>Loose Deep Waves</h3><p>Loose Deep Waves<br>• Black · 34 inch</p><div class="price">$349</div>
+ <select class="product-choice" aria-label="Choose colour for Loose Deep Waves"><option>Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Loose Deep Waves"><option>34 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Loose Deep Waves', 349)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Straight Bob" data-texture="Straight Bob" data-length="" data-lace="Transparent Lace" data-colour="Copper Orange" data-price="120">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Straight Bob wig product photograph"></div>
+ <span class="lace-pill">Transparent Lace</span><div class="lace-name">TRANSPARENT LACE</div>
+ <div class="product-info"><h3>Straight Bob</h3><p>Straight Bob<br>• Copper Orange · Length to be confirmed</p><div class="price">$120</div>
+ <select class="product-choice" aria-label="Choose colour for Straight Bob"><option>Copper Orange</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Straight Bob"><option>Length to be confirmed</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Straight Bob', 120)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Curly Bob" data-texture="Curly Bob" data-length="14" data-lace="4x4 Closure" data-colour="Black" data-price="245">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Curly Bob wig product photograph"></div>
+ <span class="lace-pill">4x4 Closure</span><div class="lace-name">4X4 CLOSURE</div>
+ <div class="product-info"><h3>Curly Bob</h3><p>Curly Bob<br>• Black · 14 inch</p><div class="price">$245</div>
+ <select class="product-choice" aria-label="Choose colour for Curly Bob"><option>Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Curly Bob"><option>14 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Curly Bob', 245)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Burmese Curly" data-texture="Burmese Curly" data-length="12" data-lace="HD Lace" data-colour="Natural Black" data-price="229">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Burmese Curly wig product photograph"></div>
+ <span class="lace-pill">HD Lace</span><div class="lace-name">HD LACE</div>
+ <div class="product-info"><h3>Burmese Curly</h3><p>Burmese Curly<br>• Natural Black · 12 inch</p><div class="price">$229</div>
+ <select class="product-choice" aria-label="Choose colour for Burmese Curly"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Burmese Curly"><option>12 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Burmese Curly', 229)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Deep Curly" data-texture="Deep Curly" data-length="24" data-lace="5x5 Closure" data-colour="Pink" data-price="337">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="Deep Curly wig product photograph"></div>
+ <span class="lace-pill">5x5 Closure</span><div class="lace-name">5X5 CLOSURE</div>
+ <div class="product-info"><h3>Deep Curly</h3><p>Deep Curly<br>• Pink · 24 inch</p><div class="price">$337</div>
+ <select class="product-choice" aria-label="Choose colour for Deep Curly"><option>Pink</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Deep Curly"><option>24 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Deep Curly', 337)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Afro Kinky" data-texture="Afro Kinky" data-length="30" data-lace="13x4 Lace Front" data-colour="Blonde" data-price="150">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Afro Kinky wig product photograph"></div>
+ <span class="lace-pill">13x4 Lace Front</span><div class="lace-name">13X4 LACE FRONT</div>
+ <div class="product-info"><h3>Afro Kinky</h3><p>Afro Kinky<br>• Blonde · 30 inch</p><div class="price">$150</div>
+ <select class="product-choice" aria-label="Choose colour for Afro Kinky"><option>Blonde</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Afro Kinky"><option>30 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Afro Kinky', 150)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Layered Straight" data-texture="Layered Straight" data-length="20" data-lace="HD Lace" data-colour="Natural Black" data-price="245">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Layered Straight wig product photograph"></div>
+ <span class="lace-pill">HD Lace</span><div class="lace-name">HD LACE</div>
+ <div class="product-info"><h3>Layered Straight</h3><p>Layered Straight<br>• Natural Black · 20 inch</p><div class="price">$245</div>
+ <select class="product-choice" aria-label="Choose colour for Layered Straight"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Layered Straight"><option>20 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Layered Straight', 245)">ADD TO CART</button></div>
+</article>
+<article class="wardrobe-card product-card" data-name="Layered Body Wave" data-texture="Layered Body Wave" data-length="20" data-lace="Transparent Lace" data-colour="Natural Black" data-price="339">
+ <div class="product-image"><button class="heart" aria-label="Add to wishlist" onclick="toggleHeart(this)">♡</button><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Layered Body Wave wig product photograph"></div>
+ <span class="lace-pill">Transparent Lace</span><div class="lace-name">TRANSPARENT LACE</div>
+ <div class="product-info"><h3>Layered Body Wave</h3><p>Layered Body Wave<br>• Natural Black · 20 inch</p><div class="price">$339</div>
+ <select class="product-choice" aria-label="Choose colour for Layered Body Wave"><option>Natural Black</option><option>Natural Black</option><option>Black</option><option>Espresso</option><option>Burgundy</option><option>Brown</option><option>Blonde</option><option>Copper Orange</option><option>Pink</option></select>
+ <select class="product-choice" aria-label="Choose length for Layered Body Wave"><option>20 inch</option><option>8 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>20 inch</option><option>24 inch</option><option>30 inch</option><option>34 inch</option></select>
+ <button class="add" onclick="addToBag('Layered Body Wave', 339)">ADD TO CART</button></div>
+</article>
+  </div>
+ </div>
+</section>
+
+<section class="story" id="story"><div class="story-image"></div><div class="story-copy"><div class="eyebrow">The Valora philosophy</div><h2>Luxury is in<br>the details.</h2><p>At VALORA, beautiful hair is more than a finishing touch. It is a feeling. Our vision is to make choosing your next look feel personal, considered and beautifully simple.</p><a class="button" href="#contact" style="align-self:flex-start">Discover VALORA</a></div></section>
+
+<section class="section" id="creator-application" style="background:#f5f0e8">
+  <div class="section-head">
+    <div class="eyebrow">WELCOME LOVELIES</div>
+    <h2>Creator application</h2>
+    <p>Please complete the application below. We will review your submission and contact you if selected. Please provide only information needed to review your application and arrange creator logistics.</p>
+  </div>
+  <form id="creator-form" style="max-width:760px;margin:0 auto;display:grid;gap:20px">
+    <label>1. First and last name *<input required name="name" placeholder="First and last name" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <label>2. Email address *<input required type="email" name="email" placeholder="Email address" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>3. Home address for shipping *</legend><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px"><input required name="street" placeholder="Street Name" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="city" placeholder="City" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="state" placeholder="State" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"><input required name="zip" placeholder="ZIP Code" style="padding:14px;border:1px solid #cfc4b3;background:#fbf9f5"></div></fieldset>
+    <label>4. Phone number *<input required type="tel" name="phone" placeholder="Phone number" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <label>5. TikTok username *<input required name="tiktok" placeholder="TikTok username" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>6. Preferred payment schedule *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="schedule" value="Weekly"> Weekly</label><label style="display:inline-flex;gap:8px"><input type="radio" name="schedule" value="Monthly"> Monthly</label></fieldset>
+    <label>7. Who referred you? *<input required name="referral" placeholder="Who referred you?" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>8. Any previous experience? *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="experience" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="experience" value="No"> No</label></fieldset>
+    <fieldset style="border:0;padding:0;margin:0"><legend>9. How’d you like to receive payment? *</legend><label style="display:inline-flex;gap:8px;margin-top:12px"><input required type="radio" name="payment" value="Paycheck"> Paycheck</label></fieldset>
+    <label>10.Actual bank name (local banks not money apps) examples Chase bank, Wells Fargo, usaa or any credit union.? *<input required name="bank" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></label>
+    <fieldset style="border:0;padding:0;margin:0"><legend>11. By posting our brand items, you agree to use only approved materials in their original form, give clear credit to our brand, and use them solely for promotional purposes. Do not imply endorsement, share sensitive content, or use our items inappropriately. We reserve the right to revoke usage at any time, and posting signifies your agreement to these terms. *</legend><label style="display:inline-flex;gap:8px;margin:12px 22px 0 0"><input required type="radio" name="terms" value="Yes"> Yes</label><label style="display:inline-flex;gap:8px"><input type="radio" name="terms" value="No"> No</label></fieldset>
+    <label>12. Why are you the best fit for us? *<textarea required name="fit" rows="4" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <label>13. Mention 3 preferred hairs and colors *<textarea required name="preferences" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <label>14. Do you have any questions? If you do, write it out here.<textarea name="questions" rows="3" style="display:block;width:100%;padding:14px;margin-top:8px;border:1px solid #cfc4b3;background:#fbf9f5"></textarea></label>
+    <button class="button" type="submit" style="justify-self:start">Submit application</button>
+  </form>
+</section>
+
+<section class="newsletter" id="contact"><div class="eyebrow">Stay in the know</div><h2>Letters from VALORA</h2><p>Be first to discover new arrivals, exclusive edits and beauty notes.</p><form class="signup" onsubmit="event.preventDefault();alert('Thank you for your interest. Newsletter signup will be connected before launch.');"><input type="email" placeholder="Your email address" required><button type="submit">SIGN UP</button></form></section>
+</main>
+<footer><div class="footer-top"><div class="footer-brand-wrap"><div class="footer-brand">VALORA</div><p style="font-size:9px;letter-spacing:2px;color:#b99a63">THE ART OF LUXURY HAIR</p></div><div class="footer-col"><h4>Explore</h4><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#story">Our story</a></div><div class="footer-col"><h4>Client care</h4><a href="#contact">Contact us</a><a href="#contact">Shipping & returns</a><a href="#contact">Wig care guide</a></div><div class="footer-col"><h4>Connect</h4><a href="#contact">Instagram</a><a href="#contact">Creator enquiries</a></div></div><div class="copyright">© 2026 VALORA. ALL RIGHTS RESERVED.</div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeDrawer()"><div class="drawer-panel"><div class="drawer-head"><h3>Your Shopping Bag</h3><button class="close" onclick="closeDrawer()">×</button></div><div id="cart-items"><p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p></div><div class="cart-total"><strong>Subtotal</strong><strong id="subtotal">—</strong></div><button class="checkout" onclick="alert('Checkout and secure payment will be connected before launch.')">CONTINUE TO CHECKOUT</button></div></div>
+<script>
+
+let cart=[];
+function addToBag(name,price){cart.push({name,price});document.getElementById('bag-count').textContent=cart.length;renderCart();openDrawer()}
+function renderCart(){
+ const el=document.getElementById('cart-items');
+ if(!cart.length){el.innerHTML='<p style="font-size:12px;color:#827b70;padding:20px 0">Your bag is currently empty.</p>';document.getElementById('subtotal').textContent='$0';return}
+ el.innerHTML=cart.map((item,i)=>`<div class="cart-item"><div><strong>${item.name}</strong><p style="color:#827b70">$${item.price}</p><button onclick="removeItem(${i})" style="border:0;background:none;text-decoration:underline;padding:0;font-size:10px">Remove</button></div></div>`).join('');
+ document.getElementById('subtotal').textContent='$'+cart.reduce((sum,item)=>sum+item.price,0);
+}
+function removeItem(i){cart.splice(i,1);document.getElementById('bag-count').textContent=cart.length;renderCart()}
+function openDrawer(){document.getElementById('drawer').classList.add('open')}
+function closeDrawer(){document.getElementById('drawer').classList.remove('open')}
+function toggleHeart(btn){btn.classList.toggle('active');btn.textContent=btn.classList.contains('active')?'♥':'♡'}
+document.getElementById('creator-form').addEventListener('submit',function(e){e.preventDefault();alert('Your application form is ready, but submissions are not connected yet. Connect a form service before launch.');});
+
+let activeStyle='All styles';
+function applyWigFilters(){
+ const cards=[...document.querySelectorAll('#product-grid .product-card')];
+ const q=document.getElementById('wig-search').value.trim().toLowerCase();
+ const selected={};document.querySelectorAll('.wig-filter').forEach(s=>selected[s.dataset.filter]=s.value);
+ let visible=0;
+ cards.forEach(card=>{
+  const text=(card.dataset.name+' '+card.dataset.texture+' '+card.dataset.length+' '+card.dataset.lace+' '+card.dataset.colour).toLowerCase();
+  const len=Number(card.dataset.length);
+  let show=text.includes(q);
+  if(activeStyle!=='All styles' && card.dataset.texture!==activeStyle && card.dataset.name!==activeStyle)show=false;
+  if(selected.length && String(len)!==selected.length)show=false;
+  if(selected.texture && card.dataset.texture!==selected.texture)show=false;
+  if(selected.colour && card.dataset.colour!==selected.colour)show=false;
+  if(selected.lace && card.dataset.lace!==selected.lace)show=false;
+  if(selected.price){const [lo,hi]=selected.price.split('-').map(Number);const p=Number(card.dataset.price);if(p<lo||p>hi)show=false;}
+  card.style.display=show?'':'none';if(show)visible++;
+ });
+ document.getElementById('result-count').textContent=`Showing ${visible} of ${cards.length} wig types`;
+}
+document.querySelectorAll('.wig-filter').forEach(s=>s.addEventListener('change',applyWigFilters));
+document.getElementById('wig-search').addEventListener('input',applyWigFilters);
+document.querySelectorAll('.style-chip').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.style-chip').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');activeStyle=btn.dataset.style;applyWigFilters();
+}));
+document.getElementById('clear-filters').addEventListener('click',()=>{
+ document.querySelectorAll('.wig-filter').forEach(s=>s.value='');
+ document.getElementById('wig-search').value='';
+ activeStyle='All styles';
+ document.querySelectorAll('.style-chip').forEach(b=>b.classList.toggle('active',b.dataset.style==='All styles'));
+ applyWigFilters();
+});
+applyWigFilters();
+</script>
+</body></html>
