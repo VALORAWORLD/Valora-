@@ -40,7 +40,7 @@ main{max-width:1320px;margin:auto;padding:64px 26px}.sectionhead{text-align:cent
   .tally-container{padding:5px;border-radius:2px}
   .tally-container iframe{min-height:1600px}
 }
-.cartpanel{position:fixed;right:0;top:0;width:min(390px,100%);height:100vh;background:#f8f6f1;z-index:50;box-shadow:-10px 0 40px #0002;padding:25px;transform:translateX(105%);transition:transform .3s;overflow:auto}.cartpanel.open{transform:translateX(0)}.carthead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.carthead h2{font-size:27px}.close{border:0;background:none;font-size:24px;cursor:pointer}.cartitem{padding:15px 0;border-bottom:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;gap:10px}.cartitem button{border:0;background:none;text-decoration:underline;cursor:pointer;font-size:10px}.checkout{display:block;margin-top:20px;text-align:center;background:var(--ink);color:#fff;text-decoration:none;padding:15px;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+.cartpanel{position:fixed;right:0;top:0;width:min(390px,100%);height:100vh;background:#f8f6f1;z-index:50;box-shadow:-10px 0 40px #0002;padding:25px;transform:translateX(105%);transition:transform .3s;overflow:auto}.cartpanel.open{transform:translateX(0)}.carthead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.carthead h2{font-size:27px}.close{border:0;background:none;font-size:24px;cursor:pointer}.cartitem{padding:15px 0;border-bottom:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;gap:10px}.cartitem button{border:0;background:none;text-decoration:underline;cursor:pointer;font-size:10px}.cartitem-main{flex:1}.cartitem-controls{display:flex;align-items:center;gap:9px;margin-top:9px}.cartitem-controls button{border:1px solid var(--line);background:#fff;text-decoration:none;width:28px;height:28px;font-size:16px}.cartitem-controls .remove{width:auto;border:0;text-decoration:underline;font-size:10px}.checkout{display:block;margin-top:20px;text-align:center;background:var(--ink);color:#fff;text-decoration:none;padding:15px;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
 footer{background:#111;color:#d8d2c8;text-align:center;padding:38px 20px;font-size:10px;letter-spacing:.08em;line-height:2}.footlogo{font:24px Georgia;letter-spacing:.25em;margin-bottom:10px}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.photo img{height:310px}}
 @media(max-width:700px){.nav{padding:14px 16px}.navlinks{display:none}.logo{font-size:22px}.hero{min-height:390px}.heroinner{padding:55px 25px}main{padding:48px 14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}.photo img{height:245px}.info{padding:12px 10px}.info h3{font-size:16px}.actions{flex-direction:column}}
@@ -70,16 +70,45 @@ footer{background:#111;color:#d8d2c8;text-align:center;padding:38px 20px;font-si
 <aside class="cartpanel" id="cart"><div class="carthead"><h2>Your bag</h2><button class="close" onclick="document.getElementById('cart').classList.remove('open')">×</button></div><div id="cartitems"></div><p id="total"></p><a class="checkout" id="checkout" href="mailto:hello@valoraworld.com?subject=VALORA%20wig%20enquiry">Request a quote</a><p class="note">Your bag is a selection list. Prices are estimates; final quotes are confirmed by VALORA.</p></aside>
 <script>
 const products = [{"name": "Copper Pixie Cut", "price": 120, "length": "Short", "texture": "Pixie", "color": "Copper", "lace": "Closure", "image": "product-01.jpg"}, {"name": "Natural Deep Curly", "price": 220, "length": "Long", "texture": "Curly", "color": "Natural Black", "lace": "Lace Front", "image": "product-02.jpg"}, {"name": "Classic Bone Straight", "price": 250, "length": "Long", "texture": "Straight", "color": "Natural Black", "lace": "Lace Front", "image": "product-03.jpg"}, {"name": "Burgundy Layered Body Wave", "price": 230, "length": "Long", "texture": "Body Wave", "color": "Burgundy", "lace": "Lace Front", "image": "product-04.jpg"}, {"name": "Kinky Curly Collection", "price": 240, "length": "Long", "texture": "Kinky Curly", "color": "Natural Black", "lace": "Lace Front", "image": "product-05.jpg"}, {"name": "Defined Curly Bob", "price": 180, "length": "Medium", "texture": "Curly", "color": "Natural Black", "lace": "Closure", "image": "product-06.jpg"}, {"name": "Soft Deep Wave", "price": 230, "length": "Long", "texture": "Deep Wave", "color": "Natural Black", "lace": "Lace Front", "image": "product-07.jpg"}, {"name": "Sleek Bob Collection", "price": 160, "length": "Short", "texture": "Straight", "color": "Mixed", "lace": "Closure", "image": "product-08.jpg"}, {"name": "Glossy Deep Curly Bob", "price": 180, "length": "Short", "texture": "Curly", "color": "Natural Black", "lace": "Closure", "image": "product-09.jpg"}, {"name": "Voluminous Water Wave", "price": 220, "length": "Long", "texture": "Water Wave", "color": "Natural Black", "lace": "Lace Front", "image": "product-10.jpg"}, {"name": "5×5 Closure Deep Curly", "price": 260, "length": "Long", "texture": "Deep Curly", "color": "Natural Black", "lace": "5×5 Closure", "image": "product-11.jpg"}, {"name": "13×4 Lace Front Afro Kinky", "price": 290, "length": "Medium", "texture": "Afro Kinky", "color": "Natural Black", "lace": "13×4 Lace Front", "image": "product-12.jpg"}, {"name": "Headband Curly", "price": 130, "length": "Long", "texture": "Curly", "color": "Natural Black", "lace": "Headband", "image": "product-13.jpg"}, {"name": "Burgundy Layered Straight", "price": 250, "length": "Long", "texture": "Straight", "color": "Burgundy", "lace": "Lace Front", "image": "product-14.jpg"}];
-const grid=document.getElementById('products'), cart=[];
+const grid=document.getElementById('products');
+const CART_STORAGE_KEY='valora-shopping-bag-v2';
+let cart=loadCart();
+function loadCart(){try{const saved=JSON.parse(localStorage.getItem(CART_STORAGE_KEY)||'[]');return Array.isArray(saved)?saved.filter(item=>products.some(p=>p.image===item.image)&&Number.isInteger(item.qty)&&item.qty>0):[]}catch(error){return []}}
+function saveCart(){try{localStorage.setItem(CART_STORAGE_KEY,JSON.stringify(cart))}catch(error){console.warn('VALORA bag could not be saved on this browser.',error)}}
 function render(){
  const q=document.getElementById('search').value.toLowerCase(), l=document.getElementById('length').value,t=document.getElementById('texture').value,c=document.getElementById('color').value,la=document.getElementById('lace').value,p=document.getElementById('price').value;
  const shown=products.filter(x=>(x.name.toLowerCase().includes(q)||x.texture.toLowerCase().includes(q))&&(!l||x.length===l)&&(!t||x.texture===t)&&(!c||x.color===c)&&(!la||x.lace===la)&&(!p||(x.price>=Number(p.split('-')[0])&&x.price<=Number(p.split('-')[1]))));
  document.getElementById('count').textContent=`Showing ${shown.length} of ${products.length} wig styles`;
  grid.innerHTML=shown.map(x=>`<article class="card"><div class="photo"><img src="${x.image}" alt="${x.name}" loading="lazy"><span class="tag">${x.lace}</span></div><div class="info"><h3>${x.name}</h3><div class="price">$${x.price} USD</div><div class="estimate">Indicative price · not fixed</div><div class="actions"><button onclick="add('${x.image}')">Add to bag</button><button class="secondary" onclick="add('${x.image}');document.getElementById('cart').classList.add('open')">Quick select</button></div></div></article>`).join('');
 }
-function add(img){if(!cart.includes(img))cart.push(img);updateCart()}
-function updateCart(){document.getElementById('bagcount').textContent=cart.length;document.getElementById('cartitems').innerHTML=cart.length?cart.map(img=>{let x=products.find(p=>p.image===img);return `<div class="cartitem"><span>${x.name}<br>$${x.price} USD</span><button onclick="removeItem('${img}')">Remove</button></div>`}).join(''):'<p>Your bag is empty.</p>';let total=cart.reduce((s,img)=>s+products.find(p=>p.image===img).price,0);document.getElementById('total').textContent=cart.length?`Indicative subtotal: $${total} USD`:'';let body=cart.map(img=>{let x=products.find(p=>p.image===img);return `${x.name} — $${x.price}`}).join('%0A');document.getElementById('checkout').href='mailto:hello@valoraworld.com?subject=VALORA%20quote%20request&body='+encodeURIComponent(body)}
-function removeItem(img){cart.splice(cart.indexOf(img),1);updateCart()}
+function add(img){
+ const item=cart.find(entry=>entry.image===img);
+ if(item)item.qty+=1;else cart.push({image:img,qty:1});
+ updateCart();
+}
+function changeQuantity(img,amount){
+ const item=cart.find(entry=>entry.image===img);
+ if(!item)return;
+ item.qty+=amount;
+ if(item.qty<=0)cart=cart.filter(entry=>entry.image!==img);
+ updateCart();
+}
+function removeItem(img){cart=cart.filter(entry=>entry.image!==img);updateCart()}
+function updateCart(){
+ saveCart();
+ const itemCount=cart.reduce((sum,item)=>sum+item.qty,0);
+ const subtotal=cart.reduce((sum,item)=>{const product=products.find(p=>p.image===item.image);return sum+(product?product.price*item.qty:0)},0);
+ document.getElementById('bagcount').textContent=itemCount;
+ document.getElementById('cartitems').innerHTML=cart.length?cart.map(item=>{
+  const product=products.find(p=>p.image===item.image);
+  if(!product)return '';
+  return `<div class="cartitem"><div class="cartitem-main"><strong>${product.name}</strong><br>$${product.price} USD each<div class="cartitem-controls"><button type="button" aria-label="Decrease ${product.name} quantity" onclick="changeQuantity('${item.image}',-1)">−</button><span>${item.qty}</span><button type="button" aria-label="Increase ${product.name} quantity" onclick="changeQuantity('${item.image}',1)">+</button><button type="button" class="remove" onclick="removeItem('${item.image}')">Remove</button></div></div><strong>$${product.price*item.qty}</strong></div>`;
+ }).join(''):'<p>Your bag is empty.</p>';
+ document.getElementById('total').textContent=cart.length?`Indicative subtotal: $${subtotal} USD`:'';
+ const quoteLines=cart.map(item=>{const product=products.find(p=>p.image===item.image);return product?`${product.name} — Qty: ${item.qty} — $${product.price*item.qty} USD`:''}).filter(Boolean);
+ quoteLines.push(`Indicative subtotal: $${subtotal} USD`);
+ document.getElementById('checkout').href='mailto:hello@valoraworld.com?subject='+encodeURIComponent('VALORA quote request')+'&body='+encodeURIComponent(quoteLines.join('\n'));
+}
 ['search','length','texture','color','lace','price'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 document.getElementById('reset').addEventListener('click',()=>{['search','length','texture','color','lace','price'].forEach(id=>document.getElementById(id).value='');render()});
 render();updateCart();
